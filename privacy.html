@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KBA LAB — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Compact Navigation with Back Toggle Icon -->
+    <nav class="navbar">
+      <div>
+        <div>
+          <a href="index.html" class="brand">
+            <span class="primary">KBA</span> <span class="accent">LAB</span>
+          </a>
+          <span style="font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-left: 6px; letter-spacing: .06em;">— Privacy</span>
+        </div>
+        <div style="font-size: .78rem; color: var(--muted); margin-top: 3px;">
+          Data protection & app permissions
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <!-- Pure Icon Toggle Button back to Main Page -->
+        <a href="index.html" class="icon-toggle active" aria-label="Back to Apps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+
+    <!-- 1. Allgemeiner Teil -->
+    <h2 class="section-title">General Privacy Notice</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Local-First Architecture</h3>
+          <p>All applications published under <strong>KBA LAB</strong> follow strict data minimization principles. Unless explicitly stated below for a specific app, no personal data is collected, transmitted to external servers, or shared with third parties.</p>
+          <div class="tag-row">
+            <span class="tag success">No Tracking</span>
+            <span class="tag">No Ads</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. App-bezogener Teil -->
+    <h2 class="section-title">App-Specific Privacy Details</h2>
+    <div class="grid">
+
+<!-- Ampy -->
+      <div class="card" id="ampy">
+        <div>
+          <h3>Amp<span style="color: rgb(0, 244, 255);">y</span></h3>
+          <p><strong>Ampy</strong> operates 100% offline without a user account. All vehicle profiles, voltage readings, measurement dates, notes, and settings are stored exclusively locally on your device. No data is transmitted to external servers. Optional JSON backup files are saved and managed solely on your own device.</p>
+          <div class="tag-row">
+            <span class="tag success">100% Offline</span>
+            <span class="tag accent">LocalStorage Only</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Briefbox -->
+      <div class="card" id="briefbox">
+        <div>
+          <h3>Briefbo<span style="color: rgb(0, 244, 255);">x</span></h3>
+          <p><strong>Briefbox</strong> operates 100% offline. All mailboxes, emptying logs, notes, and app settings are stored exclusively in the local storage (LocalStorage) on your device. No data is ever sent to any server. Optional JSON backup files are created and managed solely by you on your own device.</p>
+          <div class="tag-row">
+            <span class="tag success">100% Offline</span>
+            <span class="tag accent">LocalStorage Only</span>
+          </div>
+        </div>
+      </div>
+
+            <!-- CarEnergy+ -->
+      <div class="card" id="carenergy">
+        <div>
+          <h3>Car<span style="color: rgb(0, 244, 255);">Energy+</span></h3>
+          <p><strong>CarEnergy+</strong> requires no user account and stores all vehicle profiles, fuel/charging logs, statistics, and settings strictly locally on your device. No data is transmitted to KBA LAB servers. Network access is only used if you optionally configure your own free <em>Tankerkönig API key</em> to fetch live fuel prices directly from Tankerkönig. JSON backups are saved and managed solely on your device.</p>
+          <div class="tag-row">
+            <span class="tag success">LocalStorage Only</span>
+            <span class="tag warning">Optional API</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Kontakt (für GitHub noch optional, für Play Store später Pflicht) -->
+    <h2 class="section-title">Contact</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Developer</h3>
+          <p>For questions regarding data protection or feedback:<br>
+          <strong>Ang3lo</strong> (KBA LAB)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      programmed by <b>Ang3lo</b> &middot; &copy; 2026 &middot; MIT License
+    </footer>
+
+  </div>
+</body>
+</html>

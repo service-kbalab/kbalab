@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KBA LAB — App Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Compact Navigation with Privacy Toggle Icon -->
+    <nav class="navbar">
+      <div>
+        <div>
+          <a href="index.html" class="brand">
+            <span class="primary">KBA</span> <span class="accent">LAB</span>
+          </a>
+          <span style="font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-left: 6px; letter-spacing: .06em;">— App Management</span>
+        </div>
+        <div style="font-size: .78rem; color: var(--muted); margin-top: 3px;">
+          Practical technical everyday tools
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#support" class="nav-link">Support</a>
+        <a href="#apps" class="nav-link active">Apps</a>
+        <a href="#status" class="nav-link">Status</a>
+        <a href="#features" class="nav-link">Features</a>
+        <!-- Pure Icon Toggle Button for Privacy Policy Page -->
+        <a href="privacy.html" class="icon-toggle" aria-label="Privacy Policy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Support Section -->
+    <div id="support" style="margin-top: 14px;">
+      <div class="card" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;">
+        <div>
+          <h3 style="margin: 0 0 4px; font-size: .95rem;">Support Development</h3>
+          <p style="margin: 0; font-size: .82rem;">Enjoying KBA LAB tools? Support further development via GitHub Sponsors.</p>
+        </div>
+        <a href="https://github.com[YOUR-GITHUB-NAME]" target="_blank" class="btn ghost" style="margin: 0;">♥ GitHub Sponsor</a>
+      </div>
+    </div>
+
+    <!-- Apps Overview -->
+    <h2 class="section-title" id="apps">Apps Overview</h2>
+    <div class="grid">
+
+<!-- App 1: Ampy -->
+      <div class="card">
+        <div>
+          <!-- 1024x500 Feature Graphic (Click to enlarge) -->
+          <img src="ampy-banner.png" alt="Ampy App Preview" class="app-banner" onclick="openLightbox(this.src)">
+          
+          <h3>Amp<span style="color: rgb(0, 244, 255);">y</span></h3>
+          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
+            Check car battery, measure voltage &amp; understand charge state.
+          </p>
+          <p>
+            Your companion for car batteries, 12-volt systems, and state of charge — usable locally without an account. Record voltage readings, log measurements with dates and notes in the built-in battery logbook, manage multiple vehicles (car, motorcycle, RV), compare trends, and secure your data via JSON backup. <em>Note: Ampy is a documentation and orientation aid and does not replace professional inspection or diagnostics by a workshop.</em>
+          </p>
+          <div class="tag-row">
+            <span class="tag success">Status: Stable</span>
+            <span class="tag">Build 2026.12.09</span>
+            <span class="tag accent">100% Offline</span>
+          </div>
+        </div>
+        <div class="tag-row" style="margin-top: 18px;">
+          <a href="https://github.com[YOUR-GITHUB-NAME]/[AMPY-REPO]/releases/latest" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
+        </div>
+      </div>
+      
+      <!-- App 2: Briefbox -->
+      <div class="card">
+        <div>
+          <!-- 1024x500 Feature Graphic (Click to enlarge) -->
+          <img src="briefbox-banner.png" alt="Briefbox App Preview" class="app-banner" onclick="openLightbox(this.src)">
+          
+          <h3>Briefbo<span style="color: rgb(0, 244, 255);">x</span></h3>
+          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
+            The ideal offline helper to manage your real-world mailboxes.
+          </p>
+          <p>
+            Keep track of physical mailboxes across apartments, offices, or neighborhoods. Log emptying status (empty/full), notes, and time elapsed since the last check. Supports multiple locations, JSON backup/recovery, and 11 languages — 100% offline, ad-free, and stored locally on your device.
+          </p>
+          <div class="tag-row">
+            <span class="tag success">Status: Stable</span>
+            <span class="tag">Build 2026.12.08</span>
+            <span class="tag accent">100% Offline</span>
+          </div>
+        </div>
+        <div class="tag-row" style="margin-top: 18px;">
+          <a href="https://github.com[YOUR-GITHUB-NAME]/[BRIEFBOX-REPO]/releases/latest" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
+        </div>
+      </div>
+
+            <!-- App 3: CarEnergy+ -->
+      <div class="card">
+        <div>
+          <!-- Optional: 1024x500 Feature Graphic (Click to enlarge) -->
+          <img src="carenergy-banner.png" alt="CarEnergy+ App Preview" class="app-banner" onclick="openLightbox(this.src)">
+          
+          <h3>Car<span style="color: rgb(0, 244, 255);">Energy+</span></h3>
+          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
+            Fuel &amp; EV: Costs, consumption, range &amp; logbook.
+          </p>
+          <p>
+            Your calculator and companion for combustion engines (petrol/diesel) and electric vehicles (EV, e-bike, e-scooter) — usable locally without an account. Calculate daily or monthly costs, consumption, range, charging times, and Wh/km. Manage vehicles in the built-in logbook, track refueling/charging sessions, analyze charts, create JSON backups, and switch between 11 languages. (Optional: A free custom API key from Tankerkönig is required for live fuel prices.)
+          </p>
+          <div class="tag-row">
+            <span class="tag success">Status: Stable</span>
+            <span class="tag">Build 2026.12.08</span>
+            <span class="tag accent">Local-First</span>
+          </div>
+        </div>
+        <div class="tag-row" style="margin-top: 18px;">
+          <a href="https://github.com[YOUR-GITHUB-NAME]/[CARENERGY-REPO]/releases/latest" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
+        </div>
+      </div>
+
+    </div>
+
+        <!-- Compact Status Tile (fits content width) -->
+    <h2 class="section-title" id="status">System & Project Status</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+      <div class="card" style="display: inline-flex; width: auto; max-width: 100%; padding: 12px 16px; flex-direction: row; align-items: center; gap: 18px;">
+        <div>
+          <div style="font-family: var(--font-heading); font-weight: 700; font-size: .95rem; color: var(--primary);">Android</div>
+          <div style="font-size: .78rem; color: var(--muted);">Target Platform &amp; APK Releases</div>
+        </div>
+        <span class="tag warning" style="margin: 0; white-space: nowrap;">GitHub Release</span>
+      </div>
+    </div>
+
+
+    <!-- Features -->
+    <h2 class="section-title" id="features">Principles & Features</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Fast</h3>
+          <p>Lean architecture without unnecessary background processes for fast loading times and smooth operation.</p>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Performance</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Privacy-Friendly</h3>
+          <p>No tracking, no data sharing with third parties, and a strict focus on local-only usage.</p>
+        </div>
+        <div class="tag-row">
+          <span class="tag success">Privacy First</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <b>Ang3lo</b> &middot; &copy; 2026 &middot; MIT License
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Modal for Enlarging Images -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Enlarged Preview">
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
