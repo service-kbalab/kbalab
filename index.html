@@ -1,211 +1,559 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KBA LAB — App Management</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="page">
 
-    <!-- Compact Navigation with Privacy Toggle Icon -->
-    <nav class="navbar">
-      <div>
-        <div>
-          <a href="index.html" class="brand">
-            <span class="primary">KBA</span> <span class="accent">LAB</span>
-          </a>
-          <span style="font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-left: 6px; letter-spacing: .06em;">— App Management</span>
-        </div>
-        <div style="font-size: .78rem; color: var(--muted); margin-top: 3px;">
-          Practical technical everyday tools
-        </div>
-      </div>
+  <title>Möbelmontage & Aufbauservice für IKEA-Möbel Nürnberg – Bionenko Möbelmontage</title>
+  <meta name="description" content="Professioneller Möbel-Aufbauservice in Nürnberg & Umgebung für IKEA PAX, MALM, HEMNES, Betten & Wandmontage. Industriemeister Konstantin Bionenko – fair, pünktlich & sauber.">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="DE-BY">
+  <meta name="geo.placename" content="Nürnberg">
+  <meta name="theme-color" content="#2b2f36">
+  <link rel="canonical" href="https://montagekb.pages.dev/">
 
-      <div class="nav-links">
-        <a href="#support" class="nav-link">Support</a>
-        <a href="#apps" class="nav-link active">Apps</a>
-        <a href="#status" class="nav-link">Status</a>
-        <a href="#features" class="nav-link">Features</a>
-        <!-- Pure Icon Toggle Button for Privacy Policy Page -->
-        <a href="privacy.html" class="icon-toggle" aria-label="Privacy Policy">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          </svg>
-        </a>
-      </div>
-    </nav>
-
-    <!-- Support Section -->
-    <div id="support" style="margin-top: 14px;">
-      <div class="card" style="flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;">
-        <div>
-          <h3 style="margin: 0 0 4px; font-size: .95rem;">Support Development</h3>
-          <p style="margin: 0; font-size: .82rem;">Enjoying KBA LAB tools? Support further development via GitHub Sponsors.</p>
-        </div>
-        <a href="https://github.com/sponsors/service-kbalab" target="_blank" class="btn ghost" style="margin: 0;">♥ GitHub Sponsor</a>
-      </div>
-    </div>
-
-    <!-- Apps Overview -->
-    <h2 class="section-title" id="apps">Apps Overview</h2>
-    <div class="grid">
-
-<!-- App 1: Ampy -->
-      <div class="card">
-        <div>
-          <!-- 1024x500 Feature Graphic (Click to enlarge) -->
-          <img src="ampy-banner.png" alt="Ampy App Preview" class="app-banner" onclick="openLightbox(this.src)">
-          
-          <h3>Amp<span style="color: rgb(0, 244, 255);">y</span></h3>
-          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
-            Check car battery, measure voltage &amp; understand charge state.
-          </p>
-          <p>
-            Your companion for car batteries, 12-volt systems, and state of charge — usable locally without an account. Record voltage readings, log measurements with dates and notes in the built-in battery logbook, manage multiple vehicles (car, motorcycle, RV), compare trends, and secure your data via JSON backup. <em>Note: Ampy is a documentation and orientation aid and does not replace professional inspection or diagnostics by a workshop.</em>
-          </p>
-          <div class="tag-row">
-            <span class="tag success">Status: Stable</span>
-            <span class="tag">Build 2026.12.09</span>
-            <span class="tag accent">100% Offline</span>
-          </div>
-        </div>
-        <div class="tag-row" style="margin-top: 18px;">
-          <a href="https://github.com/service-kbalab/apps/releases?q=ampy" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
-        </div>
-      </div>
-      
-      <!-- App 2: Baza -->
-      <div class="card">
-        <div>
-          <img src="baza-banner.png" alt="Baza App Preview" class="app-banner" onclick="openLightbox(this.src)">
-
-          <h3>Baz<span style="color: rgb(0, 244, 255);">a</span></h3>
-          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
-            Track work hours, manage projects &amp; log breaks.
-          </p>
-          <p>
-            Your companion for work-time tracking, project overview, and break management — usable locally without an account. Record work and break times, manage projects and employees, assign shifts directly to projects, set hourly rates, and evaluate totals by period in the built-in time overview. <em>Note: Baza is a documentation and orientation aid and does not replace legally binding payroll or tax review.</em>
-          </p>
-          <div class="tag-row">
-            <span class="tag success">Status: Stable</span>
-            <span class="tag">Build 2026.12.16</span>
-            <span class="tag accent">100% Offline</span>
-          </div>
-        </div>
-        <div class="tag-row" style="margin-top: 18px;">
-          <a href="https://github.com/service-kbalab/apps/releases?q=baza" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
-        </div>
-      </div>
-
-      <!-- App 3: Briefbox -->
-      <div class="card">
-        <div>
-          <!-- 1024x500 Feature Graphic (Click to enlarge) -->
-          <img src="briefbox-banner.png" alt="Briefbox App Preview" class="app-banner" onclick="openLightbox(this.src)">
-          
-          <h3>Briefbo<span style="color: rgb(0, 244, 255);">x</span></h3>
-          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
-            The ideal offline helper to manage your real-world mailboxes.
-          </p>
-          <p>
-            Keep track of physical mailboxes across apartments, offices, or neighborhoods. Log emptying status (empty/full), notes, and time elapsed since the last check. Supports multiple locations, JSON backup/recovery, and 11 languages — 100% offline, ad-free, and stored locally on your device.
-          </p>
-          <div class="tag-row">
-            <span class="tag success">Status: Stable</span>
-            <span class="tag">Build 2026.12.08</span>
-            <span class="tag accent">100% Offline</span>
-          </div>
-        </div>
-        <div class="tag-row" style="margin-top: 18px;">
-          <a href="https://github.com/service-kbalab/apps/releases?q=briefbox" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
-        </div>
-      </div>
-
-            <!-- App 4: CarEnergy+ -->
-      <div class="card">
-        <div>
-          <!-- Optional: 1024x500 Feature Graphic (Click to enlarge) -->
-          <img src="carenergy-banner.png" alt="CarEnergy+ App Preview" class="app-banner" onclick="openLightbox(this.src)">
-          
-          <h3>Car<span style="color: rgb(0, 244, 255);">Energy+</span></h3>
-          <p style="color: var(--text); font-weight: 500; margin-bottom: 8px;">
-            Fuel &amp; EV: Costs, consumption, range &amp; logbook.
-          </p>
-          <p>
-            Your calculator and companion for combustion engines (petrol/diesel) and electric vehicles (EV, e-bike, e-scooter) — usable locally without an account. Calculate daily or monthly costs, consumption, range, charging times, and Wh/km. Manage vehicles in the built-in logbook, track refueling/charging sessions, analyze charts, create JSON backups, and switch between 11 languages. (Optional: A free custom API key from Tankerkönig is required for live fuel prices. Fuel price data: <a href="https://www.tankerkoenig.de" target="_blank">www.tankerkoenig.de</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank">CC BY 4.0</a>.)
-          </p>
-          <div class="tag-row">
-            <span class="tag success">Status: Stable</span>
-            <span class="tag">Build 2026.12.08</span>
-            <span class="tag accent">Local-First</span>
-          </div>
-        </div>
-        <div class="tag-row" style="margin-top: 18px;">
-          <a href="https://github.com/service-kbalab/apps/releases?q=carenergy" target="_blank" class="btn" style="width: 100%; justify-content: center;">APK Release →</a>
-        </div>
-      </div>
-
-    </div>
-
-        <!-- Compact Status Tile (fits content width) -->
-    <h2 class="section-title" id="status">System & Project Status</h2>
-    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-      <div class="card" style="display: inline-flex; width: auto; max-width: 100%; padding: 12px 16px; flex-direction: row; align-items: center; gap: 18px;">
-        <div>
-          <div style="font-family: var(--font-heading); font-weight: 700; font-size: .95rem; color: var(--primary);">Android</div>
-          <div style="font-size: .78rem; color: var(--muted);">Target Platform &amp; APK Releases</div>
-        </div>
-        <span class="tag warning" style="margin: 0; white-space: nowrap;">GitHub Release</span>
-      </div>
-    </div>
+  <!-- Open Graph (für WhatsApp-, Facebook- & Link-Vorschauen) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://montagekb.pages.dev/">
+  • <meta property="og:title" content="Möbelmontage & Aufbauservice für IKEA-Möbel Nürnberg – Bionenko">
+  <meta property="og:description" content="Entspannt einrichten statt verzweifeln – Ihr Profi für IKEA- & Möbelmontage in Nürnberg und Umgebung.">
+  <meta property="og:image" content="https://montagekb.pages.dev/images/hero.jpg">
+  <meta property="og:locale" content="de_DE">
 
 
-    <!-- Features -->
-    <h2 class="section-title" id="features">Principles & Features</h2>
-    <div class="grid">
-      <div class="card">
-        <div>
-          <h3>Fast</h3>
-          <p>Lean architecture without unnecessary background processes for fast loading times and smooth operation.</p>
-        </div>
-        <div class="tag-row">
-          <span class="tag">Performance</span>
-        </div>
-      </div>
 
-      <div class="card">
-        <div>
-          <h3>Privacy-Friendly</h3>
-          <p>No tracking, no data sharing with third parties, and a strict focus on local-only usage.</p>
-        </div>
-        <div class="tag-row">
-          <span class="tag success">Privacy First</span>
-        </div>
-      </div>
-    </div>
+  <!--
+    ============================================================
+    ANLEITUNG FÜR SIE (diese Kommentare sieht der Besucher nicht):
+    1. Suchen Sie in dieser Datei nach [PLATZHALTER] und ersetzen
+       Sie Name, Telefon, E-Mail, Adresse, HRA-Nummer usw.
+    2. Die Bilder sind bereits eingebaut und optimiert als
+       images/hero.jpg, images/detail.jpg und images/pax.jpg
+       (jeweils < 300 KB). Zum Austauschen einfach die Dateien
+       unter gleichem Namen ersetzen.
+    3. Keine externen Fonts, kein Tracking, keine Cookies – DSGVO-freundlich.
+    4. Für Cloudflare Pages: Nur diese index.html (+ ggf. Bilder) hochladen.
+    ============================================================
+  -->
 
-    <!-- Footer -->
-    <footer class="footer">
-      <b>Ang3lo</b> &middot; &copy; 2026 &middot; MIT License
-    </footer>
-
-  </div>
-
-  <!-- Lightbox Modal for Enlarging Images -->
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="Enlarged Preview">
-  </div>
-
-  <script>
-    function openLightbox(src) {
-      document.getElementById('lightbox-img').src = src;
-      document.getElementById('lightbox').classList.add('open');
+  <style>
+    :root{
+      --anthrazit:#2b2f36;
+      --anthrazit-2:#3a404a;
+      --holz:#b57a45;
+      --holz-dark:#96613a;
+      --holz-light:#fdf3ea;
+      --bg:#faf9f7;
+      --card:#ffffff;
+      --text:#23272e;
+      --muted:#6b7280;
+      --line:#e7e2d9;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(43,47,54,.08);
     }
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('open');
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion: reduce){
+      html{scroll-behavior:auto}
+      *{transition:none !important}
     }
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.65;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--holz-dark)}
+    a:focus-visible,button:focus-visible,summary:focus-visible{
+      outline:3px solid var(--holz);
+      outline-offset:3px;
+      border-radius:6px;
+    }
+    .skip-link{
+      position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;
+    }
+    .skip-link:focus{
+      position:static;width:auto;height:auto;display:block;padding:12px;background:#fff;text-align:center;
+    }
+    .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+    /* Header */
+    header{
+      position:sticky;top:0;z-index:10;
+      background:rgba(255,255,255,.95);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    .header-inner{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:14px 0;gap:16px;
+    }
+    .logo{font-weight:800;color:var(--anthrazit);text-decoration:none;font-size:1.05rem;line-height:1.2}
+    .logo span{color:var(--holz)}
+    .logo small{display:block;font-weight:500;color:var(--muted);font-size:.78rem;letter-spacing:.02em}
+    nav.main-nav{display:flex;gap:20px;flex-wrap:wrap}
+    nav.main-nav a{text-decoration:none;color:var(--anthrazit-2);font-weight:600;font-size:.95rem}
+    nav.main-nav a:hover{color:var(--holz-dark)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:700;
+      border:2px solid transparent;transition:.2s;cursor:pointer;font-size:1rem;
+    }
+    .btn-primary{background:var(--holz);color:#fff}
+    .btn-primary:hover{background:var(--holz-dark)}
+    .btn-dark{background:var(--anthrazit);color:#fff}
+    .btn-dark:hover{background:var(--anthrazit-2)}
+    .btn-outline{background:transparent;color:var(--anthrazit);border-color:#d6cfc2}
+    .btn-outline:hover{border-color:var(--anthrazit)}
+    @media(max-width:640px){
+      nav.main-nav{display:none}
+      .header-inner .btn{padding:10px 16px;font-size:.92rem}
+    }
+
+    /* Hero */
+    .hero{padding:48px 0 36px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+    @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+    .eyebrow{
+      display:inline-block;background:var(--holz-light);color:var(--holz-dark);
+      font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;
+      padding:6px 12px;border-radius:999px;margin-bottom:16px;
+    }
+    h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.12;color:var(--anthrazit);margin:0 0 16px}
+    h1 em{font-style:normal;color:var(--holz)}
+    .lead{font-size:1.13rem;color:#4b5563;margin:0 0 24px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+    .trust{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.94rem}
+    .trust li::before{content:"✓ ";color:var(--holz);font-weight:800}
+
+    .hero-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:68% center;display:block;aspect-ratio:4/3}
+
+    /* Fotos in den Sektionen (Detail- & Abschlussbild) */
+    .section-photo{margin:0}
+    .section-photo img{width:100%;object-fit:cover;display:block;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:16/9}
+    .section-photo--detail{margin-bottom:26px}
+    .section-photo--detail img{aspect-ratio:21/10;object-position:center 45%}
+    .photo-caption{margin:12px 4px 0;color:var(--muted);font-size:.92rem;text-align:center}
+
+    section{padding:44px 0}
+    h2{font-size:clamp(1.55rem,3vw,2.1rem);color:var(--anthrazit);margin:0 0 8px;line-height:1.25}
+    .section-lead{color:var(--muted);margin:0 0 28px;max-width:680px}
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+      padding:26px;box-shadow:var(--shadow);
+    }
+
+    /* Warum ich */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media(max-width:860px){.features{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.features{grid-template-columns:1fr}}
+    .features .icon{
+      width:46px;height:46px;border-radius:12px;background:var(--holz-light);
+      display:flex;align-items:center;justify-content:center;margin-bottom:12px;
+    }
+    .features .icon svg{width:24px;height:24px;color:var(--holz-dark)}
+    .features h3{margin:0 0 6px;color:var(--anthrazit);font-size:1.05rem}
+    .features p{margin:0;color:var(--muted);font-size:.96rem}
+
+    /* Preise */
+    .pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    @media(max-width:760px){.pricing{grid-template-columns:1fr}}
+    .price-card{position:relative}
+    .price-card.featured{border:2px solid var(--holz)}
+    .badge{
+      position:absolute;top:-13px;right:18px;background:var(--holz);color:#fff;
+      font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:999px;
+    }
+    .price-card h3{margin:0 0 4px;color:var(--anthrazit);font-size:1.12rem}
+    .price-card .examples{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+    .price-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+    .duration{color:var(--muted);font-weight:600}
+    .duration::before{content:"◷ ";color:var(--holz)}
+    .price{font-size:1.45rem;font-weight:800;color:var(--anthrazit)}
+    .price small{font-size:.85rem;font-weight:600;color:var(--muted)}
+    .note{
+      background:var(--holz-light);border:1px solid #ead9c4;border-radius:14px;
+      padding:16px 18px;font-size:.94rem;color:#5c4a35;margin-top:18px;
+    }
+
+    /* Ablauf */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+    @media(max-width:760px){.steps{grid-template-columns:1fr}}
+    .step{position:relative;padding-top:34px}
+    .step-num{
+      position:absolute;top:-20px;left:26px;width:42px;height:42px;border-radius:50%;
+      background:var(--anthrazit);color:#fff;font-weight:800;font-size:1.05rem;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .step h3{margin:0 0 8px;color:var(--anthrazit)}
+    .step p{margin:0;color:var(--muted)}
+
+    /* Kontakt */
+    .contact-box{
+      background:var(--anthrazit);color:#e5e7eb;border-radius:24px;padding:36px;
+      display:grid;grid-template-columns:1.1fr .9fr;gap:28px;
+    }
+    @media(max-width:760px){.contact-box{grid-template-columns:1fr;padding:26px}}
+    .contact-box h2{color:#fff}
+    .contact-box .section-lead{color:#b8bec9}
+    .contact-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .contact-list a{
+      display:flex;justify-content:space-between;align-items:center;gap:12px;
+      background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+      color:#fff;text-decoration:none;padding:16px 18px;border-radius:14px;font-weight:700;
+    }
+    .contact-list a:hover{background:rgba(255,255,255,.14)}
+    .contact-list small{display:block;font-weight:500;color:#b8bec9;font-size:.85rem}
+    .contact-list .arrow{color:var(--holz);font-size:1.2rem}
+    .privacy-note{font-size:.85rem;color:#9aa3b2;margin-top:14px}
+
+    /* Rechtliches */
+    details{
+      background:#fff;border:1px solid var(--line);border-radius:16px;
+      padding:18px 22px;margin-bottom:14px;
+    }
+    summary{font-weight:800;color:var(--anthrazit);cursor:pointer;font-size:1.05rem}
+    details .details-body{margin-top:16px;color:#374151;font-size:.96rem}
+    details h3{color:var(--anthrazit);margin:20px 0 6px;font-size:1rem}
+    details h3:first-child{margin-top:0}
+    details p{margin:0 0 10px}
+    .placeholder-mark{background:#fff3cd;padding:1px 5px;border-radius:4px}
+
+    footer{
+      border-top:1px solid var(--line);background:#fff;padding:28px 0 36px;
+      color:var(--muted);font-size:.92rem;
+    }
+    .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .footer-inner nav a{color:var(--anthrazit-2);text-decoration:none;margin-left:16px;font-weight:600}
+    .footer-inner nav a:hover{color:var(--holz-dark)}
+  </style>
+
+      <!-- Strukturierte Daten für Suchmaschinen (kein Tracking) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Bionenko Möbelmontage",
+    "description": "Professioneller Möbel-Aufbauservice in Nürnberg, Fürth, Erlangen, Baiersdorf und Forchheim für IKEA PAX, MALM, HEMNES, Küchen, Betten und Wandmontage.",
+    "image": "https://montagekb.pages.dev/images/hero.jpg",
+    "telephone": "+49 172 8368656",
+    "email": "servicekbalab@proton.me",
+    "url": "https://montagekb.pages.dev/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gabriel-von-Seidl-Platz 1",
+      "postalCode": "90478",
+      "addressLocality": "Nürnberg",
+      "addressRegion": "Bayern",
+      "addressCountry": "DE"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Nürnberg"
+      },
+      {
+        "@type": "City",
+        "name": "Fürth"
+      },
+      {
+        "@type": "City",
+        "name": "Erlangen"
+      },
+      {
+        "@type": "City",
+        "name": "Baiersdorf"
+      },
+      {
+        "@type": "City",
+        "name": "Forchheim"
+      }
+    ],
+    "priceRange": "€€"
+  }
   </script>
+
+</head>
+
+
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span>Bionenko Möbelmontage</span><small>Einzelunternehmen · Ihr Aufbauservice in Nürnberg</small></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen &amp; Preise</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+491728368656">Anrufen</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. HERO -->
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        • <span class="eyebrow">Unabhängiger Möbel-Aufbauservice</span>
+        <h1>Entspannt einrichten statt <em>verzweifeln</em></h1>
+        <p class="lead">• Ihr unabhängiger Profi für den Aufbau von IKEA- &amp; Systemmöbeln: PAX-Schränke, Küchen, Betten und Regale – fachgerecht aufgebaut, sauber und zum vereinbarten Termin. Sie sparen Zeit, Nerven und Ärger mit fehlenden Schrauben.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#kontakt">Termin anfragen</a>
+          <a class="btn btn-outline" href="#leistungen">Preise ansehen</a>
+        </div>
+        <ul class="trust">
+          <li>Zuverlässig &amp; pünktlich</li>
+          <li>Eigenes Profi-Werkzeug</li>
+          <li>Privatkunden &amp; kleine Büros</li>
+        </ul>
+      </div>
+
+      <div class="hero-photo">
+        <img src="images/hero.jpg" alt="Frisch aufgebauter weißer Kleiderschrank mit offenen Türen in einem hellen Schlafzimmer, Werkzeugkasten auf dem Holzboden daneben" width="1344" height="756" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. ÜBER MICH -->
+  <section id="ueber-mich" aria-labelledby="ueber-heading">
+    <div class="wrap">
+      <h2 id="ueber-heading">Ihr zuverlässiger Partner vor Ort</h2>
+      <p class="section-lead">Ich bin Konstantin Bionenko, Einzelunternehmer und Industriemeister – Ihr direkter Ansprechpartner von der ersten Anfrage bis zur Abnahme. Bei größeren oder schweren Aufträgen bringe ich bei Bedarf weitere Helfer mit: Durch die eingespielte Teamarbeit geht der Aufbau deutlich schneller und zu einem fairen, vorab kalkulierten Gesamtpreis.</p>
+      <figure class="section-photo section-photo--detail">
+        <img src="images/detail.jpg" alt="Hände montieren mit einem Akkuschrauber eine Möbelplatte auf einer Holzwerkbank" width="1248" height="832" loading="lazy" decoding="async">
+      </figure>
+      <div class="features">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Pünktlich &amp; zuverlässig</h3>
+          <p>Vereinbarte Termine halte ich ein. Sie erhalten vorher eine klare Zeit- oder Festpreis-Schätzung – ohne Kleingedrucktes.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.1-.5-.5-2.1 2.3-3z"/></svg></div>
+          <h3>Profi-Werkzeug inklusive</h3>
+          <p>Akkuschrauber, Wasserwaage, Bohrer und alles Weitere bringe ich mit. Kartons und Verpackungen räume ich ordentlich beiseite – auf Wunsch und nach Absprache übernehme ich auch die Entsorgung.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Saubere Arbeitsweise</h3>
+          <p>Fachgerechter Aufbau nach Herstelleranleitung, inklusive Kippsicherung und Wandmontage nach Absprache. Folien und Kartonagen hinterlasse ich besenrein.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. LEISTUNGEN & PREISE -->
+  <section id="leistungen" aria-labelledby="leistungen-heading">
+    <div class="wrap">
+      <h2 id="leistungen-heading">Leistungen &amp; Beispielpreise</h2>
+      <p class="section-lead">Orientierung auf einen Blick. Den genauen Preis erhalten Sie unverbindlich vorab – danach gilt die Vereinbarung.</p>
+
+      <div class="pricing">
+        <article class="card price-card">
+          <h3>Einzelmöbel &amp; Kommoden</h3>
+          <p class="examples">z. B. IKEA MALM, HEMNES, SONGESAND, kleine Regale &amp; Sideboards</p>
+          <div class="price-row">
+            <span class="duration">ca. 1–1,5 Std.</span>
+            <span class="price">ab 79&nbsp;€ <small>/ Stück</small></span>
+          </div>
+        </article>
+
+        <article class="card price-card featured">
+          <span class="badge">Am häufigsten gebucht</span>
+          <h3>Kleiderschrank-Systeme</h3>
+          <p class="examples">z. B. IKEA PAX 2–3&nbsp;m inkl. Innenausstattung, Türen &amp; Schubladen</p>
+          <div class="price-row">
+            <span class="duration">ca. 3–5 Std.</span>
+            <span class="price">ab 299&nbsp;€ <small>/ Schrank</small></span>
+          </div>
+        </article>
+
+        <article class="card price-card">
+          <h3>Betten &amp; Sofas</h3>
+          <p class="examples">inkl. Lattenrost, Bettkasten, Kopfteil &amp; Bezug – z. B. IKEA MALM, TARVA, Kleppstad</p>
+          <div class="price-row">
+            <span class="duration">ca. 1,5–2,5 Std.</span>
+            <span class="price">ab 129&nbsp;€ <small>/ Stück</small></span>
+          </div>
+        </article>
+
+        <article class="card price-card">
+          <h3>Wandmontage &amp; Sicherung</h3>
+          <p class="examples">Regale, TV-Boards, Bilder, Kippsicherung für Schränke &amp; Kommoden</p>
+          <div class="price-row">
+            <span class="duration">nach Aufwand</span>
+            <span class="price">55&nbsp;€ <small>/ Std.</small></span>
+          </div>
+        </article>
+      </div>
+
+            <div class="note">
+        <strong>Hinweis:</strong> Alle genannten Preise sind unverbindliche Beispielpreise und Endpreise (zzgl. eventueller Anfahrtskosten und optionaler Entsorgung). Sind bei großen Aufträgen weitere Helfer nötig, werden diese zu einem reduzierten Helfer-Satz einkalkuliert – durch die schnellere Montage profitieren Sie von einem fairen Gesamtpreis vorab. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Bei mehreren Möbeln in einem Termin lohnt sich die Anfrage besonders.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. ABLAUF -->
+  <section id="ablauf" aria-labelledby="ablauf-heading">
+    <div class="wrap">
+      <h2 id="ablauf-heading">So einfach geht’s</h2>
+      <p class="section-lead">In drei Schritten zu Ihrem fertig aufgebauten Möbelstück.</p>
+      <div class="steps">
+        <div class="card step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Anfragen</h3>
+          <p>Teilen Sie mir per Telefon, E-Mail oder WhatsApp mit, welche Möbel aufgebaut werden sollen und wann. Ein Foto der Verpackung oder der IKEA-Artikelname genügt.</p>
+        </div>
+        <div class="card step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Preis erhalten</h3>
+          <p>Sie bekommen eine unverbindliche Festpreis- oder Zeit-Schätzung. Passt der Preis, vereinbaren wir Ihren Wunschtermin fest.</p>
+        </div>
+        <div class="card step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>Aufbau vor Ort</h3>
+          <p>Ich komme mit allem Werkzeug, baue Ihr Möbel fachgerecht auf, richte es aus und staple das Verpackungsmaterial ordentlich (Entsorgung nach Vereinbarung möglich). Fertig – genießen Sie Ihr neues Möbel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Abschlussbild -->
+  <section aria-label="Fertig aufgebauter PAX-Kleiderschrank in einem hellen Schlafzimmer" style="padding-top:4px;padding-bottom:52px">
+    <div class="wrap">
+      <figure class="section-photo">
+        <img src="images/pax.jpg" alt="Fertig aufgebauter weißer PAX-Kleiderschrank mit geschlossenen Türen und Holzgriffen in einem hellen, skandinavisch eingerichteten Schlafzimmer" width="1344" height="756" loading="lazy" decoding="async">
+        <figcaption class="photo-caption">Fertig aufgebaut statt selbst verzweifelt – PAX- und andere Kleiderschranksysteme, passgenau montiert und ausgerichtet.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. KONTAKT -->
+  <section id="kontakt" aria-labelledby="kontakt-heading">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2 id="kontakt-heading">Jetzt unverbindlich anfragen</h2>
+          <p class="section-lead">Rufen Sie an, schreiben Sie eine E-Mail oder nutzen Sie WhatsApp. Ich melde mich in der Regel noch am selben Tag zurück.</p>
+          <p><strong style="color:#fff">Einsatzgebiet:</strong><br>
+          90478 Nürnberg und Umgebung (u. a. Fürth, Erlangen, Baiersdorf, Forchheim)</p>
+          <p style="color:#b8bec9;font-size:.94rem">Termine auch abends nach Vereinbarung möglich.</p>
+        </div>
+        <div>
+          <ul class="contact-list">
+            <li><a href="tel:+491728368656"><span>Telefon<small>+49 172 8368656</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="mailto:servicekbalab@proton.me"><span>E-Mail schreiben<small>servicekbalab@proton.me</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="https://wa.me/491728368656?text=Hallo%2C%20ich%20m%C3%B6chte%20ein%20M%C3%B6bel%20aufbauen%20lassen." target="_blank" rel="noopener"><span>WhatsApp<small>Nachricht mit Möbel &amp; Wunschtermin</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          </ul>
+          <p class="privacy-note">Hinweis: Beim Klick auf den WhatsApp-Link verlassen Sie diese Seite und werden zu WhatsApp (Meta Platforms, Inc.) weitergeleitet. Es werden dabei keine Daten übertragen, solange Sie dort keine Nachricht senden. Details siehe Datenschutzerklärung unten.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. RECHTLICHES -->
+  <section id="rechtliches" aria-labelledby="rechtliches-heading" style="padding-top:8px">
+    <div class="wrap">
+      <h2 id="rechtliches-heading">Rechtliche Angaben</h2>
+      <p class="section-lead">Pflichtinformationen nach deutschem Recht – zum Nachlesen und Ausdrucken.</p>
+
+      <details id="impressum">
+        <summary>Impressum</summary>
+        <div class="details-body">
+          <h3>Angaben gemäß § 5 DDG</h3>
+          <p>
+            <strong>Konstantin Bionenko</strong><br>
+            <strong>Möbelmontage (Einzelunternehmen)</strong><br>
+            Gabriel-von-Seidl-Platz 1<br>
+            90478 Nürnberg
+          </p>
+
+          <h3>Kontakt</h3>
+          <p>
+            Telefon: +49 172 8368656<br>
+            E-Mail: <span class="placeholder-mark">servicekbalab@proton.me</span>
+          </p>
+
+          <!-- Kein Handelsregistereintrag (Einzelunternehmen, ohne Eintragung als Kaufmann).
+               Falls doch eingetragen: hier Registergericht und HRA-Nummer ergänzen. -->
+
+          <h3>Umsatzsteuer</h3>
+<p>
+  Kleinunternehmer gemäß § 19 UStG (es wird keine Umsatzsteuer berechnet).
+</p>
+
+          <!-- Falls Kleinunternehmer nach § 19 UStG: stattdessen schreiben:
+               „Wir sind Kleinunternehmer im Sinne von § 19 UStG und weisen daher keine Umsatzsteuer aus.“ -->
+
+          <h3>Verantwortlich für den Inhalt</h3>
+          <p>
+            Konstantin Bionenko, Anschrift wie oben.
+          </p>
+
+          <h3>Verbraucherstreitbeilegung</h3>
+          <p>Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+          <h3>Haftung für Inhalte</h3>
+          <p>Die Inhalte dieser Seite wurden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte übernehmen wir jedoch keine Gewähr. Für externe Links sind ausschließlich deren Betreiber verantwortlich.</p>
+        </div>
+      </details>
+
+      <details id="datenschutz">
+        <summary>Datenschutzerklärung</summary>
+        <div class="details-body">
+          <h3>1. Verantwortliche Stelle</h3>
+          <p>
+            Konstantin Bionenko, Möbelmontage (Einzelunternehmen), Gabriel-von-Seidl-Platz 1, 90478 Nürnberg – Kontaktdaten (E-Mail, Telefon) wie im Impressum
+          </p>
+
+          <h3>2. Hosting über Cloudflare Pages</h3>
+          <p>Diese Website wird bei Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA (Cloudflare Pages) gehostet. Beim Aufruf der Seite verarbeitet Cloudflare automatisch Server-Logfiles, um die Seite sicher und zuverlässig ausliefern zu können (Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse an einer störungsfreien, sicheren Darstellung).</p>
+          <p>Zu den Logfiles gehören typischerweise: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite/URL, übertragene Datenmenge, Browsertyp und Betriebssystem sowie die zuvor besuchte Seite (Referrer). Diese Daten werden von Cloudflare für einen begrenzten Zeitraum gespeichert und anschließend gelöscht bzw. anonymisiert. Cloudflare verarbeitet Daten auch in den USA; es gelten die von Cloudflare bereitgestellten Standardvertragsklauseln und ergänzenden Garantien gemäß DSGVO.</p>
+          <p>Weitere Informationen finden Sie in der Datenschutzerklärung von Cloudflare.</p>
+
+          <h3>3. Keine Cookies, kein Tracking, keine externen Schriften</h3>
+          <p>Diese Seite verwendet keine Cookies, kein Webanalyse-Tool und keine externen Schriftarten- oder Tracking-Dienste. Es werden keine Bibliotheken von Servern Dritter geladen. Dadurch werden beim Besuch – abgesehen von den unter Ziffer 2 genannten Server-Logfiles beim Hoster – keine personenbezogenen Daten an Dritte übermittelt.</p>
+
+          <h3>4. Kontaktaufnahme per Telefon, E-Mail oder WhatsApp</h3>
+          <p>Wenn Sie mich per Telefon, E-Mail oder WhatsApp kontaktieren, verarbeite ich die von Ihnen übermittelten Daten (z. B. Name, Kontaktdaten, Inhalt Ihrer Anfrage, Angaben zu den aufzubauenden Möbeln), um Ihre Anfrage zu bearbeiten und einen Termin zu vereinbaren (Art. 6 Abs. 1 lit. b DSGVO). Eine Weitergabe an Dritte erfolgt nicht ohne Ihre Einwilligung.</p>
+          <p>Der WhatsApp-Button ist lediglich ein Link. Erst wenn Sie ihn anklicken und dort eine Nachricht senden, werden Daten an WhatsApp / Meta Platforms, Inc., USA, übertragen. Es gelten dann die Datenschutzbestimmungen von WhatsApp. Wenn Sie dies vermeiden möchten, nutzen Sie stattdessen Telefon oder E-Mail.</p>
+          <p>Ich lösche Ihre Daten, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+          <h3>5. Ihre Rechte</h3>
+          <p>Sie haben jederzeit das Recht auf Auskunft über Ihre gespeicherten personenbezogenen Daten, auf Berichtigung, Löschung, Einschränkung der Verarbeitung sowie auf Datenübertragbarkeit. Außerdem haben Sie ein Beschwerderecht bei der zuständigen Datenschutzaufsichtsbehörde Ihres Wohnsitzes oder Bundeslandes.</p>
+
+          <h3>6. SSL-/TLS-Verschlüsselung</h3>
+          <p>Diese Seite nutzt aus Sicherheitsgründen eine SSL- bzw. TLS-Verschlüsselung (erkennbar an „https“ in der Adresszeile), die von Cloudflare bereitgestellt wird.</p>
+
+          <h3>7. Aktualität</h3>
+          <p>Stand dieser Datenschutzerklärung: Dezember 2026. Wir passen sie an, wenn sich die Verarbeitung ändert.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© <span id="year">2026</span> Konstantin Bionenko • – Alle Preise sind Beispielpreise. <span style="display:block;font-size:0.8rem;margin-top:6px;">IKEA, PAX, MALM, HEMNES, SONGESAND, TARVA und KLEPPSTAD sind eingetragene Marken der Inter IKEA Systems B.V. Die Nennung dient ausschließlich der Beschreibung unserer unabhängigen Montagedienstleistung; es besteht keine Verbindung oder Partnerschaft zu IKEA.</span>
+</span>
+    <nav aria-label="Rechtliche Navigation">
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+      <a href="#top">Nach oben ↑</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Nur für das Copyright-Jahr – kein Tracking, kein Cookie.
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
